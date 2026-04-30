@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <h1></h1>Food Mood – Cuisine Marocaine</h1>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">Food<span>Mood</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO / SLIDER ===== -->
+  <section class="hero" id="hero">
+    <div class="slides-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a8d5ab6236?w=1400&q=80"
+             alt="Tajine marocain" />
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Cuisine Marocaine Familiale</p>
+          <h1>Une table,<br/><em>mille saveurs</em></h1>
+          <a href="menu.html" class="btn-primary">Découvrir le menu</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=1400&q=80"
+             alt="Couscous traditionnel" />
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Recettes authentiques</p>
+          <h1>Le goût de<br/><em>chez soi</em></h1>
+          <a href="about.html" class="btn-primary">Notre histoire</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1400&q=80"
+             alt="Plats marocains colorés" />
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Frais & Fait maison</p>
+          <h1>Chaque plat,<br/><em>une émotion</em></h1>
+          <a href="contact.html" class="btn-primary">Réserver une table</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Contrôles du slider -->
+    <button class="slider-btn prev" id="prevBtn" aria-label="Diapositive précédente">&#8592;</button>
+    <button class="slider-btn next" id="nextBtn" aria-label="Diapositive suivante">&#8594;</button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- ===== SECTION : POINTS FORTS ===== -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlight-card">
+        <div class="highlight-icon">🫙</div>
+        <h3>Fait Maison</h3>
+        <p>Chaque plat est préparé à la commande avec des ingrédients frais et des épices authentiques.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">🌿</div>
+        <h3>Produits Frais</h3>
+        <p>Nous sélectionnons les meilleurs produits locaux pour vous garantir une qualité irréprochable.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">🛵</div>
+        <h3>Livraison Rapide</h3>
+        <p>Profitez de nos plats chez vous en moins de 45 minutes, 7 jours sur 7.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="highlight-icon">🪑</div>
+        <h3>Espace Familial</h3>
+        <p>Une salle chaleureuse pensée pour les repas en famille dans une ambiance conviviale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION : SPÉCIALITÉS ===== -->
+  <section class="specials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Nos Incontournables</p>
+        <h2>Spécialités de la maison</h2>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card">
+          <div class="special-img">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Tajine d'agneau" />
+          </div>
+          <div class="special-info">
+            <h3>Tajine d'Agneau</h3>
+            <p>Mijoté aux pruneaux, amandes grillées et épices douces</p>
+            <span class="price">95 MAD</span>
+          </div>
+        </div>
+        <div class="special-card">
+          <div class="special-img">
+            <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=600&q=80" alt="Couscous royal" />
+          </div>
+          <div class="special-info">
+            <h3>Couscous Royal</h3>
+            <p>Semoule fine, légumes du marché et bouillon parfumé</p>
+            <span class="price">85 MAD</span>
+          </div>
+        </div>
+        <div class="special-card">
+          <div class="special-img">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80" alt="Pastilla" />
+          </div>
+          <div class="special-info">
+            <h3>Pastilla au Poulet</h3>
+            <p>Feuilletée dorée, farcie au poulet et aux amandes sucrées</p>
+            <span class="price">75 MAD</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center">
+        <a href="menu.html" class="btn-secondary">Voir tout le menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo footer-logo">Food<span>Mood</span></p>
+        <p>Cuisine marocaine familiale<br/>au cœur de la médina.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – Ven : 11h – 23h<br/>Sam – Dim : 10h – 00h</p>
+        <h4 style="margin-top:1rem;">Contact</h4>
+        <p>📍 12 Rue des Épices, Marrakech<br/>📞 +212 6 00 00 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Food Mood. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

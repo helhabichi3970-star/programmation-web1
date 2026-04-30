@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu – Food Mood</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">Food<span>Mood</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <header class="page-header">
+    <div class="page-header-overlay"></div>
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80" alt="Plats marocains" />
+    <div class="page-header-content">
+      <p class="slide-tag">Fait maison chaque jour</p>
+      <h1>Notre <em>Menu</em></h1>
+    </div>
+  </header>
+
+  <!-- ===== FILTRES DE CATÉGORIE ===== -->
+  <section class="menu-section">
+    <div class="container">
+      <div class="menu-filters" id="menuFilters">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="entrees">Entrées</button>
+        <button class="filter-btn" data-filter="plats">Plats principaux</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+        <button class="filter-btn" data-filter="boissons">Boissons</button>
+      </div>
+
+      <!-- ===== GRILLE DES PLATS ===== -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- ENTRÉES -->
+        <div class="menu-card" data-category="entrees">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=500&q=80" alt="Zaalouk" />
+            <span class="menu-badge">Entrée</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Zaalouk</h3>
+              <span class="price">35 MAD</span>
+            </div>
+            <p>Salade d'aubergines grillées, tomates, ail, cumin et coriandre fraîche</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="entrees">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Salade marocaine" />
+            <span class="menu-badge">Entrée</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Salade Marocaine</h3>
+              <span class="price">30 MAD</span>
+            </div>
+            <p>Tomates, poivrons, concombre, olives noires et herbes fraîches</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="entrees">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=500&q=80" alt="Soupe Harira" />
+            <span class="menu-badge">Entrée</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Harira</h3>
+              <span class="price">25 MAD</span>
+            </div>
+            <p>Soupe traditionnelle aux tomates, lentilles, pois chiches et coriandre</p>
+          </div>
+        </div>
+
+        <!-- PLATS PRINCIPAUX -->
+        <div class="menu-card" data-category="plats">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80" alt="Tajine agneau" />
+            <span class="menu-badge">Plat</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Tajine d'Agneau</h3>
+              <span class="price">95 MAD</span>
+            </div>
+            <p>Mijoté aux pruneaux, amandes grillées et épices douces</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="plats">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=500&q=80" alt="Couscous royal" />
+            <span class="menu-badge">Plat</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Couscous Royal</h3>
+              <span class="price">85 MAD</span>
+            </div>
+            <p>Semoule fine, légumes du marché et bouillon parfumé au safran</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="plats">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=500&q=80" alt="Pastilla" />
+            <span class="menu-badge">Plat</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Pastilla au Poulet</h3>
+              <span class="price">75 MAD</span>
+            </div>
+            <p>Feuilletée dorée, farcie au poulet, amandes et sucre glace</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="plats">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80" alt="Tajine poulet" />
+            <span class="menu-badge">Plat</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Tajine Poulet Citron</h3>
+              <span class="price">80 MAD</span>
+            </div>
+            <p>Poulet fermier, citrons confits, olives et herbes fraîches</p>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=500&q=80" alt="Chebakia" />
+            <span class="menu-badge">Dessert</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Chebakia</h3>
+              <span class="price">20 MAD</span>
+            </div>
+            <p>Gâteau au sésame frit, enrobé de miel et de fleur d'oranger</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Briouates" />
+            <span class="menu-badge">Dessert</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Briouates aux Amandes</h3>
+              <span class="price">25 MAD</span>
+            </div>
+            <p>Feuilletés croustillants farcis à la pâte d'amande et à la cannelle</p>
+          </div>
+        </div>
+
+        <!-- BOISSONS -->
+        <div class="menu-card" data-category="boissons">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80" alt="Thé à la menthe" />
+            <span class="menu-badge">Boisson</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Thé à la Menthe</h3>
+              <span class="price">15 MAD</span>
+            </div>
+            <p>Thé vert Gunpowder, menthe fraîche et sucre, servi en théière</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="boissons">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1600271772470-bd22a42787b3?w=500&q=80" alt="Jus d'avocat" />
+            <span class="menu-badge">Boisson</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3>Jus d'Avocat</h3>
+              <span class="price">30 MAD</span>
+            </div>
+            <p>Avocat frais mixé avec lait, miel et une touche de fleur d'oranger</p>
+          </div>
+        </div>
+
+      </div><!-- fin menu-grid -->
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo footer-logo">Food<span>Mood</span></p>
+        <p>Cuisine marocaine familiale<br/>au cœur de la médina.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – Ven : 11h – 23h<br/>Sam – Dim : 10h – 00h</p>
+        <h4 style="margin-top:1rem;">Contact</h4>
+        <p>📍 12 Rue des Épices, Marrakech<br/>📞 +212 6 00 00 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Food Mood. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

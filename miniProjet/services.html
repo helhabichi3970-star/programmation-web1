@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services – Food Mood</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">Food<span>Mood</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <header class="page-header">
+    <div class="page-header-overlay"></div>
+    <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1400&q=80" alt="Services restaurant" />
+    <div class="page-header-content">
+      <p class="slide-tag">Ce que nous offrons</p>
+      <h1>Nos <em>Services</em></h1>
+    </div>
+  </header>
+
+  <!-- ===== SERVICES PRINCIPAUX ===== -->
+  <section class="services-main">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Pour chaque occasion</p>
+        <h2>Comment pouvons-nous vous servir ?</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1 : Sur place -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🪑</span>
+          </div>
+          <h3>Restauration sur Place</h3>
+          <p>Profitez de notre salle chaleureuse, décorée dans un esprit marocain authentique. Idéal pour les repas en famille ou entre amis, dans une ambiance conviviale et détendue.</p>
+          <ul class="service-list">
+            <li>✓ Salle de 60 couverts</li>
+            <li>✓ Espace privatisable</li>
+            <li>✓ Accessibilité PMR</li>
+            <li>✓ Wi-Fi gratuit</li>
+          </ul>
+        </div>
+
+        <!-- Service 2 : Livraison -->
+        <div class="service-card featured">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🛵</span>
+          </div>
+          <div class="featured-badge">Populaire</div>
+          <h3>Livraison à Domicile</h3>
+          <p>Régalez-vous chez vous avec nos plats livrés chauds et dans les délais. Notre équipe de livreurs couvre toute la ville de Marrakech en moins de 45 minutes.</p>
+          <ul class="service-list">
+            <li>✓ Livraison en 30–45 min</li>
+            <li>✓ 7 jours sur 7</li>
+            <li>✓ Suivi en temps réel</li>
+            <li>✓ Emballages écologiques</li>
+          </ul>
+          <a href="contact.html" class="btn-primary">Commander</a>
+        </div>
+
+        <!-- Service 3 : À emporter -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🥡</span>
+          </div>
+          <h3>À Emporter (Click & Collect)</h3>
+          <p>Commandez en ligne et récupérez votre repas en quelques minutes sans attendre. Pratique pour les pauses déjeuner ou les soirées chargées.</p>
+          <ul class="service-list">
+            <li>✓ Commande en avance</li>
+            <li>✓ Prêt en 20 minutes</li>
+            <li>✓ Aucun frais de service</li>
+            <li>✓ Paiement en ligne ou sur place</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICE : ÉVÉNEMENTS ===== -->
+  <section class="events-service">
+    <div class="container events-grid">
+      <div class="events-img">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=700&q=80" alt="Événement privatisé" />
+      </div>
+      <div class="events-text">
+        <p class="section-tag">Occasions spéciales</p>
+        <h2>Organisation d'Événements & Traiteur</h2>
+        <p>Anniversaires, mariages, repas d'affaires, cérémonies familiales… Food Mood prend en charge l'organisation de vos événements de A à Z. Notre équipe crée des menus sur mesure adaptés à vos goûts et à votre budget.</p>
+        <div class="events-features">
+          <div class="event-feature">
+            <span>🎂</span>
+            <p><strong>Anniversaires</strong> – Décoration et menu personnalisés</p>
+          </div>
+          <div class="event-feature">
+            <span>💍</span>
+            <p><strong>Mariages</strong> – Buffets traditionnels marocains</p>
+          </div>
+          <div class="event-feature">
+            <span>💼</span>
+            <p><strong>Repas d'affaires</strong> – Formules déjeuner corporate</p>
+          </div>
+          <div class="event-feature">
+            <span>🏠</span>
+            <p><strong>À domicile</strong> – Chef à domicile sur demande</p>
+          </div>
+        </div>
+        <a href="contact.html" class="btn-primary">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RÉSERVATION RAPIDE ===== -->
+  <section class="quick-reserve">
+    <div class="container text-center">
+      <p class="section-tag">Réservez votre table</p>
+      <h2>Prêt à nous rendre visite ?</h2>
+      <p>Réservez votre table en ligne ou appelez-nous directement. Nous sommes ouverts 7 jours sur 7.</p>
+      <div class="reserve-cta">
+        <a href="contact.html" class="btn-primary">Réserver en ligne</a>
+        <a href="tel:+212600000000" class="btn-secondary">📞 +212 6 00 00 00 00</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo footer-logo">Food<span>Mood</span></p>
+        <p>Cuisine marocaine familiale<br/>au cœur de la médina.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – Ven : 11h – 23h<br/>Sam – Dim : 10h – 00h</p>
+        <h4 style="margin-top:1rem;">Contact</h4>
+        <p>📍 12 Rue des Épices, Marrakech<br/>📞 +212 6 00 00 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Food Mood. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

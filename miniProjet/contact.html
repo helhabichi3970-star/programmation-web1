@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – Food Mood</title>
+<link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="logo">Food<span>Mood</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <header class="page-header">
+    <div class="page-header-overlay"></div>
+    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1400&q=80" alt="Contact restaurant" />
+    <div class="page-header-content">
+      <p class="slide-tag">On adore vous entendre</p>
+      <h1>Nous <em>Contacter</em></h1>
+    </div>
+  </header>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section">
+    <div class="container contact-grid">
+
+      <!-- Infos de contact -->
+      <div class="contact-info">
+        <p class="section-tag">Retrouvez-nous</p>
+        <h2>Venez nous voir ou écrivez-nous</h2>
+        <p>Que ce soit pour une réservation, une question sur le menu ou l'organisation d'un événement, notre équipe vous répond dans les plus brefs délais.</p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              <p>12 Rue des Épices, Médina<br/>40000 Marrakech, Maroc</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Téléphone</strong>
+              <p>+212 6 00 00 00 00</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>contact@foodmood.ma</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Horaires</strong>
+              <p>Lun – Ven : 11h – 23h<br/>Sam – Dim : 10h – 00h</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulaire de contact -->
+      <div class="contact-form-wrap">
+        <h3>Envoyez-nous un message</h3>
+
+        <!-- Message de succès (caché par défaut) -->
+        <div class="form-success" id="formSuccess">
+          <span>✅</span>
+          <p>Merci ! Votre message a bien été envoyé. Nous vous répondrons dans les 24 heures.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nom">Nom complet *</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre nom" />
+              <span class="error-msg" id="nomError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse email *</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sujet">Sujet *</label>
+            <select id="sujet" name="sujet">
+              <option value="">-- Sélectionnez un sujet --</option>
+              <option value="reservation">Réservation de table</option>
+              <option value="livraison">Livraison / Commande</option>
+              <option value="evenement">Organisation d'événement</option>
+              <option value="autre">Autre demande</option>
+            </select>
+            <span class="error-msg" id="sujetError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre demande..."></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full" id="submitBtn">
+            Envoyer le message
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== MAP (placeholder statique) ===== -->
+  <section class="map-section">
+    <div class="map-placeholder">
+      <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1400&q=80" alt="Carte Marrakech" style="width:100%;height:400px;object-fit:cover;opacity:0.6;" />
+      <div class="map-pin">
+        <span>📍</span>
+        <p>12 Rue des Épices, Marrakech</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo footer-logo">Food<span>Mood</span></p>
+        <p>Cuisine marocaine familiale<br/>au cœur de la médina.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – Ven : 11h – 23h<br/>Sam – Dim : 10h – 00h</p>
+        <h4 style="margin-top:1rem;">Contact</h4>
+        <p>📍 12 Rue des Épices, Marrakech<br/>📞 +212 6 00 00 00 00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Food Mood. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
